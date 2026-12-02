@@ -4,3 +4,9 @@ nav{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;text-align:center;max-w
 nav a:focus-visible{outline-offset:-4px}.page-title{margin-bottom:12px}.page-intro{color:#666;margin-bottom:30px}.entry h3{font-size:18px;margin:0 0 3px;font-weight:600}.entry p{margin-bottom:12px}.meta{color:#777;font-size:14px;margin-bottom:12px}.entry ul{padding-left:19px;margin:10px 0 15px}.entry li{margin-bottom:6px}.entry + .entry{margin-top:25px}.tags{font-size:13px;color:#666}.section-body{min-width:0}.section-body p{margin-bottom:12px}.section-body p:last-child{margin-bottom:0}section h2{grid-row:auto}section .section-body{grid-column:2}.contact a{color:inherit} @media(max-width:620px){section .section-body{grid-column:auto}}
 
 footer{text-align:center}.text-link,.close-link{font:inherit;color:var(--accent);background:none;border:0;padding:0;cursor:pointer}.text-link{text-decoration:underline;text-underline-offset:4px}.close-link{font-size:18px;line-height:1;padding:0 4px;vertical-align:middle}.text-link:focus-visible,.close-link:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.link-switch{min-width:0;overflow-wrap:anywhere}.link-switch [hidden]{display:none!important}#resume-options a{white-space:nowrap}
+
+.links button.text-link, .links button.close-link { appearance: none; -webkit-appearance: none; background: transparent; border: none; box-shadow: none; border-radius: 0; margin: 0; padding: 0; font: inherit; color: var(--accent); cursor: pointer; }
+.links button.text-link { text-decoration: underline; text-underline-offset: 4px; }
+.links button.close-link { text-decoration: none; font-size: 15px; line-height: 1; margin-left: 4px; vertical-align: baseline; }
+.links button:hover { color: #111; }
+.links button:focus:not(:focus-visible) { outline: none; }

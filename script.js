@@ -16,8 +16,8 @@ function setupSwitch(name) {
   options.addEventListener('keydown', event => {
     if (event.key === 'Escape') close();
   });
-  if (name === 'email') document.getElementById('email-close').addEventListener('click', close);
-  else options.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setTimeout(close, 0)));
+  document.getElementById(`${name}-close`).addEventListener('click', close);
+  if (name === 'resume') options.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setTimeout(close, 0)));
 }
 setupSwitch('email');
 setupSwitch('resume');
