@@ -17,12 +17,12 @@
     <div class="hero">
       <img class="portrait" src="assets/headshot.webp" alt="Portrait of Jon Domanus" width="125" height="125">
       <div>
-        <h1>Jon Domanus</h1>
+        <h1><button type="button" class="copy-name" data-copy="Jon Domanus" aria-label="Copy name">Jon Domanus</button></h1>
         <p class="sub">Computer Science at UIC</p>
         <div class="links">
           <span class="link-switch">
             <button class="text-link" id="email-toggle" aria-expanded="false" aria-controls="email-options">Email</button>
-            <span id="email-options" hidden><a href="mailto:jonathanadomanus@gmail.com">jonathanadomanus@gmail.com</a> <button class="close-link" id="email-close" aria-label="Hide email">×</button></span>
+            <span id="email-options" hidden><button type="button" class="text-link copy-link" data-copy="jonathanadomanus@gmail.com">jonathanadomanus@gmail.com</button> <button class="close-link" id="email-close" aria-label="Hide email">×</button></span>
           </span>
           <a href="https://github.com/j-doma">GitHub</a>
           <a href="https://www.linkedin.com/in/jon-domanus/">LinkedIn</a>
@@ -31,7 +31,7 @@
             <span id="resume-options" hidden>Resume Download <a href="assets/resume.pdf" download="Jon-Domanus-Resume.pdf">(PDF)</a> <a href="assets/resume.docx" download="Jon-Domanus-Resume.docx">(DOCX)</a> <button type="button" class="close-link" id="resume-close" aria-label="Close resume downloads">×</button></span>
           </span>
         </div>
-        <p class="contact">Chicago, IL · <a href="tel:+16307161574">630-716-1574</a></p>
+        <p class="contact">Chicago, IL · <button type="button" class="text-link copy-link" data-copy="630-716-1574">630-716-1574</button></p>
       </div>
     </div>
     <div class="intro">
@@ -68,8 +68,9 @@
       </div>
     </section>
 
-    <footer>Jon Domanus · <a href="mailto:jonathanadomanus@gmail.com">jonathanadomanus@gmail.com</a></footer>
+    <footer><button type="button" class="copy-name" data-copy="Jon Domanus" aria-label="Copy name">Jon Domanus</button> · <button type="button" class="text-link copy-link" data-copy="jonathanadomanus@gmail.com">jonathanadomanus@gmail.com</button></footer>
   </main>
   <script src="script.js"></script>
+  <span id="copy-status" class="sr-only" role="status"></span>
 </body>
 </html>

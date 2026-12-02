@@ -10,3 +10,5 @@ footer{text-align:center}.text-link,.close-link{font:inherit;color:var(--accent)
 .links button.close-link { text-decoration: none; font-size: 15px; line-height: 1; margin-left: 4px; vertical-align: baseline; }
 .links button:hover { color: #111; }
 .links button:focus:not(:focus-visible) { outline: none; }
+
+.copy-name,.copy-link{appearance:none;background:none;border:0;padding:0;margin:0;box-shadow:none;border-radius:0;font:inherit;color:inherit;cursor:pointer;letter-spacing:inherit}.copy-name:hover{color:#315c45}.copy-name:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.copy-link{text-decoration:underline;text-underline-offset:4px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
