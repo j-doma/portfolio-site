@@ -20,10 +20,16 @@
         <h1>Jon Domanus</h1>
         <p class="sub">Computer Science at UIC</p>
         <div class="links">
-          <a href="mailto:jonathanadomanus@gmail.com">Email</a>
+          <span class="link-switch">
+            <button class="text-link" id="email-toggle" aria-expanded="false" aria-controls="email-options">Email</button>
+            <span id="email-options" hidden><a href="mailto:jonathanadomanus@gmail.com">jonathanadomanus@gmail.com</a> <button class="close-link" id="email-close" aria-label="Hide email">×</button></span>
+          </span>
           <a href="https://github.com/j-doma">GitHub</a>
           <a href="https://www.linkedin.com/in/jon-domanus/">LinkedIn</a>
-          <a href="assets/resume.docx" download>Resume</a>
+          <span class="link-switch">
+            <button class="text-link" id="resume-toggle" aria-expanded="false" aria-controls="resume-options">Resume</button>
+            <span id="resume-options" hidden>Resume Download <a href="assets/resume.pdf" download="Jon-Domanus-Resume.pdf">(PDF)</a> <a href="assets/resume.docx" download="Jon-Domanus-Resume.docx">(DOCX)</a></span>
+          </span>
         </div>
         <p class="contact">Chicago, IL · <a href="tel:+16307161574">630-716-1574</a></p>
       </div>
@@ -36,7 +42,7 @@
       <h2>What I’m doing now</h2>
       <div class="section-body">
         <p>I work at UIC’s LIT Lab as an undergraduate researcher. Last summer I built an Android app for the Temi robot and helped run a study in family households. I’m now working with the Misty robot on an educational research project.</p>
-        <p>Outside the lab, I’m building a voice-controlled assistant for my XR glasses and learning about automotive firmware. I also work as a tire technician at Discount Tire.</p>
+        <p>Outside the lab, I’m building a voice-controlled assistant for my XR glasses and learning about automotive firmware.</p>
       </div>
     </section>
     <section>
@@ -64,5 +70,6 @@
 
     <footer>Jon Domanus · <a href="mailto:jonathanadomanus@gmail.com">jonathanadomanus@gmail.com</a></footer>
   </main>
+  <script src="script.js"></script>
 </body>
 </html>
