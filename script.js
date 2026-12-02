@@ -40,16 +40,43 @@ async function copyText(value) {
   if (!success) throw new Error('Copy failed');
 }
 
+const copyTip = document.createElement('span');
+copyTip.className = 'copy-tooltip';
+copyTip.setAttribute('aria-hidden', 'true');
+copyTip.hidden = true;
+document.body.appendChild(copyTip);
+let tipTimer, tipTarget;
+function hideTip() {
+  clearTimeout(tipTimer);
+  copyTip.hidden = true;
+  tipTarget = null;
+}
+function positionTip() {
+  if (!tipTarget || !tipTarget.getClientRects().length) { hideTip(); return; }
+  const rect = tipTarget.getBoundingClientRect();
+  const center = rect.left + rect.width / 2;
+  const half = copyTip.offsetWidth / 2;
+  const x = Math.max(half + 6, Math.min(window.innerWidth - half - 6, center));
+  const below = rect.top < copyTip.offsetHeight + 12;
+  copyTip.classList.toggle('below', below);
+  copyTip.style.left = `${x}px`;
+  copyTip.style.top = `${below ? rect.bottom + 7 : rect.top - copyTip.offsetHeight - 7}px`;
+  copyTip.style.setProperty('--arrow-x', `${center - x}px`);
+}
+window.addEventListener('scroll', positionTip, {passive: true});
+window.addEventListener('resize', positionTip);
 document.querySelectorAll('[data-copy]').forEach(button => {
-  const original = button.textContent;
-  let timer;
   button.addEventListener('click', async () => {
-    clearTimeout(timer);
     let message;
     try { await copyText(button.dataset.copy); message = 'Copied!'; }
     catch (_) { message = 'Copy failed'; }
-    button.textContent = message;
-    document.getElementById('copy-status').textContent = message;
-    timer = setTimeout(() => { button.textContent = original; }, 1500);
+    hideTip();
+    tipTarget = button;
+    copyTip.textContent = message;
+    copyTip.hidden = false;
+    positionTip();
+    const status = document.getElementById('copy-status');
+    if (status) status.textContent = message;
+    tipTimer = setTimeout(hideTip, 1500);
   });
 });
